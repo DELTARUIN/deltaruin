@@ -6,11 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://brcd1dm1bgucf" path="res://assets/graphics/ui/menu_heros.png" id="3_433ub"]
 [ext_resource type="Texture2D" uid="uid://drtkdkhtqsk5t" path="res://assets/graphics/characters/soul/the_soul.png" id="5_nvhsi"]
 [ext_resource type="AudioStream" uid="uid://dmm0fswoftc5t" path="res://assets/audio/effects/common/snd_menumove.wav" id="6_tid2w"]
-[ext_resource type="FontFile" uid="uid://y5f35muubhh4" path="res://assets/fonts/normal.ttf" id="7_ru1li"]
+[ext_resource type="FontFile" uid="uid://dmtt8i0qf1pay" path="res://assets/fonts/normal.ttf" id="7_ru1li"]
 [ext_resource type="AudioStream" uid="uid://xpo0gxfoum1p" path="res://assets/audio/effects/common/snd_select.wav" id="7_vggj4"]
 [ext_resource type="AudioStream" uid="uid://cyb6kl8342ys5" path="res://assets/audio/effects/common/snd_swing.wav" id="8_3uqf2"]
 [ext_resource type="AudioStream" uid="uid://bn5w06alfpbxy" path="res://assets/audio/music/with_hope_crossed_on_our_hearts.mp3" id="9_433ub"]
-[ext_resource type="PackedScene" uid="uid://q4huav4cbriv" path="res://scenes/ui/archive_slot.tscn" id="10_slot"]
+[ext_resource type="PackedScene" uid="uid://c155q0qjogfa8" path="res://scenes/ui/archive_slot.tscn" id="10_slot"]
 
 [sub_resource type="Theme" id="Theme_yjyqx"]
 default_font = ExtResource("1_nvfcb")
@@ -198,14 +198,14 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -233.0
+offset_left = -210.0
 offset_top = -100.0
-offset_right = 193.0
+offset_right = 216.00006
 offset_bottom = -22.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_constants/h_separation = 8
-theme_override_constants/v_separation = 4
+theme_override_constants/h_separation = 32
+theme_override_constants/v_separation = 8
 columns = 3
 
 [node name="Item0" type="HBoxContainer" parent="ArchiveSelect/Actions" unique_id=1745000011]
@@ -308,13 +308,20 @@ snd_cancel = NodePath("../SndCancel")
 
 [node name="Heart" type="TextureRect" parent="ArchiveSelect/NameInput" unique_id=939621920]
 modulate = Color(1, 1, 1, 0.8)
-layout_mode = 0
-offset_right = 18.0
-offset_bottom = 18.0
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.021000002
+anchor_right = 0.016
+anchor_bottom = 0.021000002
+offset_left = -10.240001
+offset_top = -10.080001
+offset_right = 9.759999
+offset_bottom = 9.919999
 texture = SubResource("AtlasTexture_1t8fe")
 
 [node name="Title" type="Label" parent="ArchiveSelect/NameInput" unique_id=675070377]
-texture_filter = 1
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -324,10 +331,10 @@ offset_top = 40.0
 offset_right = 98.0
 offset_bottom = 72.0
 grow_horizontal = 2
-theme_override_constants/shadow_offset_x = 0
-theme_override_constants/shadow_offset_y = 0
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.21568628)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 0.21568628)
 theme_override_fonts/font = SubResource("FontVariation_nvhsi")
-text = "输入你自己的名字。"
+text = "ENTER YOUR OWN NAME."
 
 [node name="EnteredName" type="Label" parent="ArchiveSelect/NameInput" unique_id=1149797105]
 layout_mode = 1
