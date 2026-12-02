@@ -144,24 +144,63 @@ func question_text() -> String:
 
 #region 转移
 
-## 上移：选槽态在槽间循环；确认态切换「开始/返回」；操作栏换行或回槽区
+## 统一方向移动：支持八方向（dx: -1左/1右，dy: -1上/1下；到边界停止，不循环）
+func move(dx: int, dy: int) -> void:
+	if dx == 0 and dy == 0:
+		return
+	match state:
+		State.SLOT_SELECTED:
+			if dy > 0 and cursor == SLOT_COUNT - 1:
+				state = State.BAR_SELECTED
+				bar_index = clampi(BAR_COPY + dx, 0, BAR_COLS - 1)
+			elif dy != 0:
+				cursor = clampi(cursor + dy, 0, SLOT_COUNT - 1)
+		State.BAR_SELECTED:
+			var row := bar_index / BAR_COLS
+			var col := bar_index % BAR_COLS
+			if dy < 0 and row == 0:
+				state = State.SLOT_SELECTED
+			else:
+				row = clampi(row + dy, 0, (BAR_COUNT - 1) / BAR_COLS)
+				col = clampi(col + dx, 0, BAR_COLS - 1)
+				bar_index = row * BAR_COLS + col
+		State.CLEAR_SELECT, State.COPY_SELECT_SOURCE, State.COPY_SELECT_TARGET:
+			if dy != 0:
+				cursor = clampi(cursor + dy, 0, SLOT_COUNT - 1)
+		State.CONFIRM_OPEN:
+			var d := dx if dx != 0 else dy
+			confirm_item = ConfirmItem.START if d < 0 else ConfirmItem.BACK
+		State.CLEAR_CONFIRM, State.CLEAR_CONFIRM_AGAIN, State.COPY_CONFIRM:
+			var d := dx if dx != 0 else dy
+			confirm_yes = d < 0
+
+
+## 四向移动
 func move_up() -> void:
-	_move_vertical(-1)
+	move(0, -1)
 
-
-## 下移：同上
 func move_down() -> void:
-	_move_vertical(1)
+	move(0, 1)
 
-
-## 左移：确认态切「开始/返回」；操作栏换列；确认框切「是/否」
 func move_left() -> void:
-	_move_horizontal(-1)
+	move(-1, 0)
 
-
-## 右移：同左移
 func move_right() -> void:
-	_move_horizontal(1)
+	move(1, 0)
+
+
+## 四斜向移动
+func move_up_left() -> void:
+	move(-1, -1)
+
+func move_up_right() -> void:
+	move(1, -1)
+
+func move_down_left() -> void:
+	move(-1, 1)
+
+func move_down_right() -> void:
+	move(1, 1)
 
 
 ## 确认键：按当前状态推进；返回本次确认产生的动作（由场景脚本执行）
@@ -268,7 +307,7 @@ func _press_ok_on_copy_target() -> Action:
 	return Action.COPY
 
 
-## 垂直移动的状态分派
+## 垂直移动的状态分派（到边界停止，不循环）
 func _move_vertical(dir: int) -> void:
 	match state:
 		State.SLOT_SELECTED:
@@ -276,36 +315,34 @@ func _move_vertical(dir: int) -> void:
 				state = State.BAR_SELECTED
 				bar_index = BAR_COPY
 			else:
-				cursor = posmod(cursor + dir, SLOT_COUNT)
+				cursor = clampi(cursor + dir, 0, SLOT_COUNT - 1)
 		State.CONFIRM_OPEN:
-			_toggle_confirm_item()
+			confirm_item = ConfirmItem.START if dir < 0 else ConfirmItem.BACK
 		State.BAR_SELECTED:
 			var on_second_row := bar_index >= BAR_COLS
 			if dir > 0:
-				if on_second_row:
-					state = State.SLOT_SELECTED
-				else:
+				if not on_second_row:
 					bar_index += BAR_COLS
 			elif on_second_row:
 				bar_index -= BAR_COLS
 			else:
 				state = State.SLOT_SELECTED
 		State.CLEAR_SELECT, State.COPY_SELECT_SOURCE, State.COPY_SELECT_TARGET:
-			cursor = posmod(cursor + dir, SLOT_COUNT)
+			cursor = clampi(cursor + dir, 0, SLOT_COUNT - 1)
 		State.CLEAR_CONFIRM, State.CLEAR_CONFIRM_AGAIN, State.COPY_CONFIRM:
-			confirm_yes = not confirm_yes
+			confirm_yes = dir < 0
 
 
-## 水平移动的状态分派
+## 水平移动的状态分派（到边界停止，不循环）
 func _move_horizontal(dir: int) -> void:
 	match state:
 		State.CONFIRM_OPEN:
-			_toggle_confirm_item()
+			confirm_item = ConfirmItem.START if dir < 0 else ConfirmItem.BACK
 		State.BAR_SELECTED:
 			var col := bar_index % BAR_COLS
-			bar_index = bar_index - col + posmod(col + dir, BAR_COLS)
+			bar_index = bar_index - col + clampi(col + dir, 0, BAR_COLS - 1)
 		State.CLEAR_CONFIRM, State.CLEAR_CONFIRM_AGAIN, State.COPY_CONFIRM:
-			confirm_yes = not confirm_yes
+			confirm_yes = dir < 0
 
 
 ## 切换二次确认当前项（开始↔返回）；仅确认态生效

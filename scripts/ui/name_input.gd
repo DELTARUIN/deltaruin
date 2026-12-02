@@ -197,8 +197,23 @@ func _refresh() -> void:
 		var selected := _cells[state.row][state.col] as Label
 		var row: Control = selected.get_parent()
 		selected.add_theme_color_override("font_color", COLOR_SELECTED)
-		_heart.position = _grid.position + row.position + selected.position \
-			+ Vector2((selected.size.x - HEART_SIZE.x) / 2, (selected.size.y - HEART_SIZE.y) / 2.0)
+		
+		#_heart.position = _grid.position + row.position + selected.position \
+		#	+ Vector2((selected.size.x - HEART_SIZE.x) / 2, (selected.size.y - HEART_SIZE.y) / 2.0)
+		
+		var _heart_tween: Tween
+		
+		var target_pos: Vector2 = _grid.position + row.position + selected.position \
+		+ (selected.size - HEART_SIZE) * 0.5
+
+		if _heart_tween and _heart_tween.is_valid():
+			_heart_tween.kill()
+
+		_heart_tween = create_tween()
+		_heart_tween.set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
+		_heart_tween.tween_property(_heart, "position", target_pos, 0.35)
+
+		
 		return
 
 	_confirm_name.text = state.name

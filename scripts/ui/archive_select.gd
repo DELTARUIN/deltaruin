@@ -12,8 +12,8 @@ signal exit_requested           ## 选档界面请求返回
 
 #region 常量：交互参数
 
-const INPUT_COOLDOWN := 0.15          ## 输入去抖（秒）
-const HEART_SPEED := 1200.0           ## 红心光标移动速度（像素/秒，move_toward）
+const INPUT_COOLDOWN := 0.0          ## 输入去抖（秒）
+const HEART_SPEED := 20.0           ## 红心光标移动速度（像素/秒，move_toward）
 
 const EMPTY_NAME := "[空白]"          ## 空槽玩家名占位（与场景默认文案一致）
 const EMPTY_TIME := "--:--"           ## 空槽游玩时间占位
@@ -43,6 +43,10 @@ const STATUS_NO_COPY := "没有可以复制的对象。"
 @export var snd_move: AudioStreamPlayer
 @export var snd_ok: AudioStreamPlayer
 @export var snd_cancel: AudioStreamPlayer
+
+@onready var _actions: Array = [
+	$Actions/Item0/Label,$Actions/Item1/Label,$Actions/Item2/Label,
+	$Actions/Item3/Label,$Actions/Item4/Label,$Actions/Item5/Label]
 
 var state := ArchiveSelectState.new()
 
@@ -236,13 +240,20 @@ func _move_heart(delta: float) -> void:
 		_heart.visible = true
 		_heart.global_position = target
 		return
-	_heart.global_position = _heart.global_position.move_toward(target, HEART_SPEED * delta)
-
+	_heart.global_position = _heart.global_position.lerp(target, 1.0 - exp(-HEART_SPEED * delta))
 
 ## 红心光标的目标锚点（全局坐标，18×18 左上角）：
 ## 槽区→槽左缘；操作栏→项文本左侧；槽内确认→所选项（开始/返回 或 是/否）
 func _heart_anchor() -> Vector2:
 	var slot: ArchiveSlot = _slots[state.cursor]
+	print(slot);
+	
+	for i: int in _actions.size():
+		if state.state == ArchiveSelectState.State.BAR_SELECTED:
+			_actions[i].modulate = Color.WHITE if i == state.bar_index else Color("#9a9ab3")
+		else:
+			_actions[i].modulate = Color("#9a9ab3")
+		
 	if state.is_slot_cursor():
 		return slot.heart_anchor(false)
 	if state.state == ArchiveSelectState.State.BAR_SELECTED:
@@ -276,6 +287,7 @@ func _focus_signature() -> String:
 func _refresh_slots() -> void:
 	var slots := GameManager.get_all_slots()
 	var occupied: Array[bool] = []
+	
 	for i: int in ArchiveSelectState.SLOT_COUNT:
 		var data: SaveData = slots[i]
 		occupied.append(data != null)

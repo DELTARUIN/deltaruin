@@ -24,7 +24,7 @@ const HEART_GAP := 4.0   ## 红心与文本左缘的间距
 @onready var _confirm_start: Label = $MarginContainer/VBoxContainer/Confirm/ConfirmStart
 @onready var _confirm_back: Label = $MarginContainer/VBoxContainer/Confirm/ConfirmBack
 
-@export var modulate_color := Color("#9a9ab3")
+@export var modulate_color := Color("9a9ab3ff")
 @export var highlight_color := Color("#ffec28")
 
 #endregion
@@ -59,12 +59,16 @@ func set_highlight(on: bool) -> void:
 	reset_modulate()
 
 func reset_modulate() -> void:
-	if _is_highlight :
-		modulate = highlight_color
-	elif not _is_focused:
-		modulate = modulate_color
+	var state =  get_parent().get_parent().state
+	if state.state == ArchiveSelectState.State.SLOT_SELECTED or state.state == ArchiveSelectState.State.CONFIRM_OPEN or state.state == ArchiveSelectState.State.CLEAR_SELECT or state.state == ArchiveSelectState.State.CLEAR_CONFIRM or state.state == ArchiveSelectState.State.CLEAR_CONFIRM_AGAIN:
+		if _is_highlight :
+			modulate = highlight_color
+		elif not _is_focused:
+			modulate = modulate_color
+		else:
+			modulate = Color.WHITE
 	else:
-		modulate = Color.WHITE
+		modulate = modulate_color
 
 ## 还原常态：位置文本/显隐/颜色、姓名行、确认区、红框全部复位
 func clear_overlay() -> void:
