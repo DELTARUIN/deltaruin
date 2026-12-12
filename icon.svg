@@ -1,1 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"><rect width="124" height="124" x="2" y="2" fill="#363d52" stroke="#212532" stroke-width="4" rx="14"/><g fill="#fff" transform="translate(12.322 12.322)scale(.101)"><path d="M105 673v33q407 354 814 0v-33z"/><path fill="#478cbf" d="m105 673 152 14q12 1 15 14l4 67 132 10 8-61q2-11 15-15h162q13 4 15 15l8 61 132-10 4-67q3-13 15-14l152-14V427q30-39 56-81-35-59-83-108-43 20-82 47-40-37-88-64 7-51 8-102-59-28-123-42-26 43-46 89-49-7-98 0-20-46-46-89-64 14-123 42 1 51 8 102-48 27-88 64-39-27-82-47-48 49-83 108 26 42 56 81zm0 33v39c0 276 813 276 814 0v-39l-134 12-5 69q-2 10-14 13l-162 11q-12 0-16-11l-10-65H446l-10 65q-4 11-16 11l-162-11q-12-3-14-13l-5-69z"/><path d="M483 600c0 34 58 34 58 0v-86c0-34-58-34-58 0z"/><circle cx="725" cy="526" r="90"/><circle cx="299" cy="526" r="90"/></g><g fill="#414042" transform="translate(12.322 12.322)scale(.101)"><circle cx="307" cy="532" r="60"/><circle cx="717" cy="532" r="60"/></g></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: visioncortex VTracer 0.6.4 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="320" height="320">
+<path d="M0,0 L60,0 L60,10 L80,10 L80,20 L90,20 L90,30 L110,30 L110,20 L120,20 L120,10 L140,10 L140,0 L200,0 L200,10 L220,10 L220,20 L230,20 L230,30 L240,30 L240,40 L250,40 L250,60 L260,60 L260,120 L250,120 L250,140 L240,140 L240,160 L230,160 L230,180 L220,180 L220,190 L210,190 L210,200 L200,200 L200,210 L190,210 L190,220 L180,220 L180,230 L170,230 L170,240 L160,240 L160,250 L150,250 L150,260 L140,260 L140,270 L130,270 L130,280 L120,280 L120,290 L110,290 L110,300 L90,300 L90,290 L80,290 L80,280 L70,280 L70,270 L60,270 L60,260 L50,260 L50,250 L40,250 L40,240 L30,240 L30,230 L20,230 L20,220 L10,220 L10,210 L0,210 L0,200 L-10,200 L-10,190 L-20,190 L-20,180 L-30,180 L-30,160 L-40,160 L-40,140 L-50,140 L-50,120 L-60,120 L-60,60 L-50,60 L-50,40 L-40,40 L-40,30 L-30,30 L-30,20 L-20,20 L-20,10 L0,10 Z " fill="#000000" transform="translate(60,10)"/>
+<path d="M0,0 L60,0 L60,10 L80,10 L80,20 L90,20 L90,30 L110,30 L110,20 L120,20 L120,10 L140,10 L140,0 L200,0 L200,10 L220,10 L220,20 L230,20 L230,30 L240,30 L240,40 L250,40 L250,60 L260,60 L260,120 L240,120 L240,60 L230,60 L230,40 L220,40 L220,30 L200,30 L200,20 L140,20 L140,30 L120,30 L120,40 L110,40 L110,50 L90,50 L90,40 L80,40 L80,30 L60,30 L60,20 L0,20 L0,30 L-20,30 L-20,40 L-30,40 L-30,60 L-40,60 L-40,120 L-30,120 L-30,140 L-20,140 L-20,160 L-10,160 L-10,180 L0,180 L0,190 L10,190 L10,200 L20,200 L20,210 L30,210 L30,220 L40,220 L40,230 L50,230 L50,240 L60,240 L60,250 L70,250 L70,260 L80,260 L80,270 L90,270 L90,280 L110,280 L110,300 L90,300 L90,290 L80,290 L80,280 L70,280 L70,270 L60,270 L60,260 L50,260 L50,250 L40,250 L40,240 L30,240 L30,230 L20,230 L20,220 L10,220 L10,210 L0,210 L0,200 L-10,200 L-10,190 L-20,190 L-20,180 L-30,180 L-30,160 L-40,160 L-40,140 L-50,140 L-50,120 L-60,120 L-60,60 L-50,60 L-50,40 L-40,40 L-40,30 L-30,30 L-30,20 L-20,20 L-20,10 L0,10 Z " fill="#FFFFFF" transform="translate(60,10)"/>
+<path d="M0,0 L30,0 L30,10 L50,10 L50,20 L60,20 L60,30 L70,30 L70,60 L50,60 L50,50 L30,50 L30,40 L10,40 L10,30 L20,30 L20,20 L-10,20 L-10,10 L0,10 Z " fill="#FFFFFF" transform="translate(50,80)"/>
+<path d="M0,0 L20,0 L20,10 L30,10 L30,20 L0,20 L0,30 L10,30 L10,40 L-10,40 L-10,50 L-30,50 L-30,60 L-50,60 L-50,30 L-40,30 L-40,20 L-30,20 L-30,10 L0,10 Z " fill="#FFFFFF" transform="translate(250,80)"/>
+<path d="M0,0 L40,0 L40,10 L50,10 L50,30 L40,30 L40,40 L30,40 L30,50 L10,50 L10,40 L0,40 L0,30 L-10,30 L-10,10 L0,10 Z " fill="#FFFFFF" transform="translate(140,100)"/>
+<path d="M0,0 L60,0 L60,10 L50,10 L50,20 L40,20 L40,30 L20,30 L20,20 L10,20 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(130,210)"/>
+<path d="M0,0 L20,0 L20,20 L0,20 L0,30 L-10,30 L-10,50 L-30,50 L-30,30 L-20,30 L-20,20 L-10,20 L-10,10 L0,10 Z " fill="#FFFFFF" transform="translate(40,20)"/>
+<path d="M0,0 L10,0 L10,10 L20,10 L20,20 L30,20 L30,30 L-20,30 L-20,20 L-10,20 L-10,10 L0,10 Z " fill="#FFFFFF" transform="translate(200,160)"/>
+<path d="M0,0 L10,0 L10,10 L20,10 L20,20 L30,20 L30,30 L-20,30 L-20,20 L-10,20 L-10,10 L0,10 Z " fill="#FFFFFF" transform="translate(110,160)"/>
+<path d="M0,0 L10,0 L10,60 L0,60 Z " fill="#000000" transform="translate(310,70)"/>
+<path d="M0,0 L10,0 L10,60 L0,60 Z " fill="#FFFFFF" transform="translate(300,70)"/>
+<path d="M0,0 L10,0 L10,60 L0,60 Z " fill="#000000" transform="translate(0,70)"/>
+<path d="M0,0 L60,0 L60,10 L0,10 Z " fill="#000000" transform="translate(200,10)"/>
+<path d="M0,0 L60,0 L60,10 L0,10 Z " fill="#000000" transform="translate(60,10)"/>
+<path d="M0,0 L20,0 L20,20 L0,20 Z " fill="#FFFFFF" transform="translate(10,50)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#000000" transform="translate(150,300)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#FFFFFF" transform="translate(150,290)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#000000" transform="translate(280,170)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#FFFFFF" transform="translate(270,170)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#000000" transform="translate(30,170)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#000000" transform="translate(290,150)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#FFFFFF" transform="translate(280,150)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#FFFFFF" transform="translate(30,150)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#000000" transform="translate(20,150)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#000000" transform="translate(300,130)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#FFFFFF" transform="translate(290,130)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#FFFFFF" transform="translate(20,130)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#000000" transform="translate(10,130)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#000000" transform="translate(300,50)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#FFFFFF" transform="translate(290,50)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#FFFFFF" transform="translate(150,50)"/>
+<path d="M0,0 L10,0 L10,20 L0,20 Z " fill="#000000" transform="translate(10,50)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#000000" transform="translate(150,40)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#FFFFFF" transform="translate(20,40)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#000000" transform="translate(260,20)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#000000" transform="translate(180,20)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#000000" transform="translate(120,20)"/>
+<path d="M0,0 L20,0 L20,10 L0,10 Z " fill="#000000" transform="translate(40,20)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(170,290)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(140,290)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(180,280)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(170,280)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(140,280)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(130,280)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(190,270)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(180,270)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(130,270)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(120,270)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(200,260)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(190,260)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(120,260)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(110,260)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(200,250)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(110,250)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(100,250)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(210,240)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(100,240)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(90,240)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(220,230)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(90,230)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(80,230)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(230,220)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(80,220)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(70,220)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(240,210)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(70,210)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(60,210)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(250,200)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(60,200)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(50,200)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(260,190)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(50,190)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(40,190)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(270,70)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(40,70)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(290,40)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(280,40)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(170,40)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#FFFFFF" transform="translate(140,40)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(20,40)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(280,30)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(170,30)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(140,30)"/>
+<path d="M0,0 L10,0 L10,10 L0,10 Z " fill="#000000" transform="translate(30,30)"/>
+</svg>
