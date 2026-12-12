@@ -250,9 +250,9 @@ func _heart_anchor() -> Vector2:
 	
 	for i: int in _actions.size():
 		if state.state == ArchiveSelectState.State.BAR_SELECTED:
-			_actions[i].modulate = Color.WHITE if i == state.bar_index else Color("#9a9ab3")
+			_actions[i].modulate = Color.WHITE if i == state.bar_index else Color("#B3979B")
 		else:
-			_actions[i].modulate = Color("#9a9ab3")
+			_actions[i].modulate = Color("#B3979B")
 		
 	if state.is_slot_cursor():
 		return slot.heart_anchor(false)

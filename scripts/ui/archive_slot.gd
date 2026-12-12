@@ -24,7 +24,7 @@ const HEART_GAP := 4.0   ## 红心与文本左缘的间距
 @onready var _confirm_start: Label = $MarginContainer/VBoxContainer/Confirm/ConfirmStart
 @onready var _confirm_back: Label = $MarginContainer/VBoxContainer/Confirm/ConfirmBack
 
-@export var modulate_color := Color("9a9ab3ff")
+@export var modulate_color := Color("#B3979B")
 @export var highlight_color := Color("#ffec28")
 
 #endregion
